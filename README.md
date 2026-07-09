@@ -5,7 +5,7 @@ A Python backend featuring an AI-powered Fact Teller Agent using **Azure OpenAI 
 ## Setup Instructions
 
 ### 1. Prerequisites
-Make sure you have Python 3.8+ installed on your system.
+Make sure you have Python 3.12+ installed on your system.
 
 ### 2. Install Dependencies
 Install the required packages using pip:
