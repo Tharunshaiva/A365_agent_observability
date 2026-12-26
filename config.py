@@ -38,4 +38,4 @@ class DefaultConfig:
     ).lower() == "true"
 
     SERVICE_NAME = os.environ.get("SERVICE_NAME", "fact-teller-a365-agent")
-    SERVICE_NAMESPACE = os.environ.get("SERVICE_NAMESPACE", "acuvate.factteller")
+    SERVICE_NAMESPACE = os.environ.get("SERVICE_NAMESPACE", "factteller")
